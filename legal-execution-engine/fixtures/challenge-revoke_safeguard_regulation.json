@@ -1,0 +1,15 @@
+{
+  "assertion": "Regulation 9 was revoked with effect from 2026-01-01, before the transfer; the safeguard route was unavailable.",
+  "challenge_class": "repealed_law",
+  "challenge_id": "CH-REV-01",
+  "operations": [
+    {
+      "authority_id": "ZZ-TR-2022-reg9",
+      "fields": {
+        "effective_until": "2026-01-01",
+        "lifecycle_status": "REPEALED"
+      },
+      "op": "set_authority"
+    }
+  ]
+}

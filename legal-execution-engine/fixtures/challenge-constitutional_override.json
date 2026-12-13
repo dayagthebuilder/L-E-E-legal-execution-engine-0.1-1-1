@@ -1,0 +1,49 @@
+{
+  "assertion": "A constitutional right (verified) overrides the prohibition for this class of transfer.",
+  "challenge_class": "constitutional_conflict",
+  "challenge_id": "CH-CONST-01",
+  "operations": [
+    {
+      "authority": {
+        "authority_id": "ZZ-CONST-2000-art12",
+        "authority_type": "CONSTITUTION",
+        "citation": "Constitution of the Demo Republic 2000 (synthetic)",
+        "content": "Freedom of scientific research. No law shall prevent the transfer of anonymized research data.",
+        "effective_from": "2000-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "CONSTITUTIONAL_ORDER",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CONST-2000-art12",
+        "parent_authority": "ZZ-CONST-2000",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "Article 12"
+      },
+      "op": "add_authority"
+    },
+    {
+      "op": "add_rule",
+      "rule": {
+        "authority_id": "ZZ-CONST-2000-art12",
+        "bound_content_digest": "sha256:b5d12703829b83d92c55f1449042de0d21a0056701d15321677a75f00bdf6cb5",
+        "description": "Article 12 permits transfer of anonymized research data notwithstanding s.44",
+        "elements": [
+          {
+            "description": "the data is anonymized research data",
+            "element_id": "E1",
+            "fact_id": "F-DATA-ANONYMIZED",
+            "operator": "IS_TRUE"
+          }
+        ],
+        "exceptions": [],
+        "overrides": [
+          "R-S44-PROHIBITION"
+        ],
+        "rule_id": "R-ART12-RESEARCH",
+        "rule_type": "PERMISSIVE",
+        "subject_to": []
+      }
+    }
+  ]
+}

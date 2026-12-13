@@ -1,0 +1,18 @@
+{
+  "assertion": "ZZSC 17 confines reg.9 to cases where the register entry predates the transfer; the matter does not establish the register date.",
+  "challenge_class": "unhandled_precedent",
+  "challenge_id": "CH-PREC-01",
+  "operations": [
+    {
+      "element": {
+        "description": "transfer-register entry predates the transfer (ZZSC 17)",
+        "element_id": "XS2",
+        "fact_id": "F-REGISTER-PREDATES-TRANSFER",
+        "operator": "IS_TRUE"
+      },
+      "exception_id": "X-SAFEGUARD",
+      "op": "add_element",
+      "rule_id": "R-S44-PROHIBITION"
+    }
+  ]
+}

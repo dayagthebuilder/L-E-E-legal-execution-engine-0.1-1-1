@@ -1,0 +1,42 @@
+{
+  "demo_receipt_digests": {
+    "S1.receipt": "sha256:92e60d337ce08d85b3f94a7fdcf42c1810fedabb67cbbfe7415c7a3958fcde84",
+    "S10.receipt_zy": "sha256:0dbc4b7d514dbe2bdfb5e0719879cafda9e0211299e589ef7c30636930d33faa",
+    "S2.receipt": "sha256:f7e4edc9e084995adede0f79f411202e263deb6899fc1b3ccee38d9d094e823a",
+    "S3.receipt": "sha256:f037c93260b14b1a9ff0e8cf7d46bc713353cca1f6b9d4ae6b1c066c65a4cdac",
+    "S3.receipt_after_repair": "sha256:a7a7e10c2e25cfa47d95807ba62036d25883a4ed3a939e01e54cc34957d4b055",
+    "S4.receipt": "sha256:cd973480d985b317bf7a659945c24e211b2c950c207d901135ee7e76d088cf21",
+    "S5.receipt": "sha256:a2f3254b1cb04c511736fc827bebf2d2dbc5d2aef2393e638e7827b982a128a4",
+    "S8.receipt": "sha256:e83f40a2c033feee2a1f06a31c8ec627fccbf123efcdd249badfb872069979ba",
+    "S9.receipt_after": "sha256:fd36f08c2d6c01365592f0e146a6b97b23e74323809f66c6e6a187bd9ffd83ac",
+    "S9.receipt_before": "sha256:7368db7863eed98705ff438f87f2f1547f7e33fe7fd2a67ee2ba44331ea31aa3",
+    "S9.receipt_executed": "sha256:4c0691b209a98345dad9bb2ad2a279d0133264170813bbd6b5df891fe8fa2c67"
+  },
+  "demo_trace_digest": "sha256:2f8326fd52e412f5dba7fdcbefe9668087cabad4c21df3dbb9ae0c76f07b70c4",
+  "engine_version": "1.0.0",
+  "example_response_digests": {
+    "challenge": "sha256:2eff8737e568bafe00819427a74b27c5d7a80dd0772a8021c75c8f9eb8b28222",
+    "determination": "sha256:aa1ed086b53661d68a16b5ad98d113e5e85e226862476e3f399f7623c4cb0daf",
+    "determination_inline": "sha256:81d1ffb1ef950c3712bbc8a86a9197a0e1a1dbae27af2a9cee8845531ea808a8",
+    "instrument": "sha256:e07a6bb1a84bcc78c188e7157e3d0dc467798aa7f9eba5188e97a9760a8a4651",
+    "instrument_other_jurisdiction": "sha256:389f75c83fa3f61ed162708278286372c80654ed05dc5cc0d6cf2f016a17208d",
+    "malformed": "sha256:1640108c2ccfa302369b555f136f4fa15c8300f5ebc14a8bc2b0926ea71fe544",
+    "mutation": "sha256:bb2b89976b7d889f45e2e551d8bd66ae36443475c78306a70f384493c7344fd8",
+    "replay": "sha256:b7630d55b33523f65b05fcae16c602f589ae4d17c31fd88f54ed59300bf19caa"
+  },
+  "fixture_determination": {
+    "receipt_digest": "sha256:92e60d337ce08d85b3f94a7fdcf42c1810fedabb67cbbfe7415c7a3958fcde84",
+    "verdict": "UNKNOWN"
+  },
+  "fixture_instrument_ZY": {
+    "execution_status": "UNKNOWN",
+    "final_status": "LEGAL_CONFLICT_FOUND",
+    "receipt_digest": "sha256:230d3380cb9d0516f5e331a70af35b803f82ebeea77c74ce08722d7f2864f193"
+  },
+  "fixture_instrument_ZZ": {
+    "execution_status": "UNKNOWN",
+    "final_status": "LEGAL_CONFLICT_FOUND",
+    "receipt_digest": "sha256:7368db7863eed98705ff438f87f2f1547f7e33fe7fd2a67ee2ba44331ea31aa3"
+  },
+  "model_version": "analytical-model/31-sections"
+}

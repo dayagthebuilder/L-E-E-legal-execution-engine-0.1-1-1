@@ -1,0 +1,16 @@
+{
+  "operations": [
+    {
+      "fact": {
+        "description": "Transfer register entry TR-2026-031 (2026-02-10) predates the transfer (2026-02-14)",
+        "epistemic_status": "OBSERVED",
+        "evidence_digest": "sha256:ca30e4a996a3a9f7da8356df3c9976e3d1a1291d33f661131e09c3a1350fb6e0",
+        "evidence_id": "EV-TRANSFER-REGISTER",
+        "fact_id": "F-REGISTER-PREDATES-TRANSFER",
+        "observed_at": "2026-02-21",
+        "value": true
+      },
+      "op": "add_fact"
+    }
+  ]
+}

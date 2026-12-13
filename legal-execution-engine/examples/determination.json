@@ -1,0 +1,7 @@
+{
+  "context_ref": "../fixtures/context.json",
+  "kind": "DETERMINATION",
+  "matter_ref": "../fixtures/matter.json",
+  "registry_ref": "../fixtures/registry.json",
+  "request_id": "REQ-DET-001"
+}

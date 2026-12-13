@@ -1,0 +1,587 @@
+{
+  "context_ref": "../fixtures/context.json",
+  "expected_receipt": {
+    "authority_chain_digest": "sha256:c620dff8f7a6071edcac7935e730e0194f59df6a619310ec0356f22523b04a7a",
+    "commit_point": "sha256:32cd31f451d22cc7426e00c2a237a0036c05816a31c81f5e8030932bad1052f0",
+    "conflict_of_laws": null,
+    "determination_class": "ENGINE_LEGAL_DETERMINATION",
+    "engine_version": "1.0.0",
+    "execution_context": {
+      "committed_at": "2026-03-01T12:00:00Z",
+      "engine_version": "1.0.0",
+      "model_version": "analytical-model/31-sections",
+      "observer_identity": "independent-observer/receipt-only-v1",
+      "operator": "demo",
+      "registry_id": "FIXTURE-REGISTRY-2026-03",
+      "registry_provenance_class": "FIXTURE"
+    },
+    "execution_context_digest": "sha256:ae1465a5b66736d1503d03e30bf3fc808ea667742c9ffbd84a1abc501718b58a",
+    "fact_receipts": [
+      {
+        "description": "Acme Analytics Ltd is a registered data controller",
+        "detail": "evidence authenticated by digest",
+        "epistemic_status": "OBSERVED",
+        "evidence_status": "VERIFIED",
+        "fact_id": "F-ACTOR-ROLE",
+        "observed_at": "2026-02-20",
+        "source": "EV-REGISTER-EXTRACT",
+        "source_digest": "sha256:90be7b443f0448d7ba3115ff750c23720a12942f382ca6913d682675d261b622",
+        "status": "VERIFIED",
+        "value": "controller"
+      },
+      {
+        "description": "Each affected data subject gave explicit informed consent to the transfer",
+        "detail": "evidence authenticated by digest",
+        "epistemic_status": "OBSERVED",
+        "evidence_status": "VERIFIED",
+        "fact_id": "F-CONSENT-GIVEN",
+        "observed_at": "2026-02-20",
+        "source": "EV-CONSENT-SEARCH",
+        "source_digest": "sha256:252d6d380b35f7a44c95aad975ebdfc9c1e66a6acafcb1c50f465440116ce7db",
+        "status": "VERIFIED",
+        "value": false
+      },
+      {
+        "description": "Region-X is designated adequate in Schedule 1",
+        "detail": "evidence authenticated by digest",
+        "epistemic_status": "OBSERVED",
+        "evidence_status": "VERIFIED",
+        "fact_id": "F-DESTINATION-ADEQUATE",
+        "observed_at": "2026-02-20",
+        "source": "EV-SCHEDULE1-CHECK",
+        "source_digest": "sha256:17533d7a10f570e60608651de4c035a9e764f8621538c7c205ca59fa0e70934d",
+        "status": "VERIFIED",
+        "value": false
+      },
+      {
+        "description": "The vendor environment is located outside the Republic",
+        "detail": "evidence authenticated by digest",
+        "epistemic_status": "OBSERVED",
+        "evidence_status": "VERIFIED",
+        "fact_id": "F-DESTINATION-OUTSIDE",
+        "observed_at": "2026-02-20",
+        "source": "EV-TRANSFER-LOG",
+        "source_digest": "sha256:d22edd3ffd8780172ec35e5b85f71e835e5feadbf0f7b896bf21a8224b6a1af3",
+        "status": "VERIFIED",
+        "value": true
+      },
+      {
+        "description": "Standard Transfer Clauses executed with the recipient and recorded in the transfer register",
+        "detail": "epistemic status ALLEGED does not establish the fact",
+        "epistemic_status": "ALLEGED",
+        "evidence_status": "NOT_EVALUATED",
+        "fact_id": "F-SAFEGUARD-EXECUTED",
+        "observed_at": "2026-02-20",
+        "source": "EV-STC-DRAFT",
+        "source_digest": "sha256:68c1747b89e3b3d647b33597a9981b81a72030ef64d7feefb1f22f65e98eaae6",
+        "status": "UNESTABLISHED",
+        "value": true
+      },
+      {
+        "description": "Personal data was transferred to the vendor environment",
+        "detail": "evidence authenticated by digest",
+        "epistemic_status": "OBSERVED",
+        "evidence_status": "VERIFIED",
+        "fact_id": "F-TRANSFER-OCCURRED",
+        "observed_at": "2026-02-20",
+        "source": "EV-TRANSFER-LOG",
+        "source_digest": "sha256:d22edd3ffd8780172ec35e5b85f71e835e5feadbf0f7b896bf21a8224b6a1af3",
+        "status": "VERIFIED",
+        "value": true
+      }
+    ],
+    "failure_codes": [
+      "FACT_UNKNOWN",
+      "MANDATORY_EXCEPTION_UNRESOLVED"
+    ],
+    "jurisdiction": "ZZ-DEMO",
+    "legal_authorities": [
+      {
+        "authority_id": "ZZ-CONST-2000",
+        "authority_status": "VERIFIED",
+        "authority_type": "CONSTITUTION",
+        "chain": [
+          {
+            "authority_id": "ZZ-CONST-2000",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          }
+        ],
+        "citation": "Constitution of the Demo Republic 2000 (synthetic)",
+        "content_digest": "sha256:92d904494a21239f58c866b9ba7d733add0630afbf91f3e5582041cbfee01653",
+        "effective_from": "2000-01-01",
+        "effective_until": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "CONSTITUTIONAL_ORDER",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CONST-2000",
+        "parent_authority": null,
+        "provenance_class": "FIXTURE",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": null,
+        "verification_detail": "verified: authentic text, within jurisdiction, operative, chained to root"
+      },
+      {
+        "authority_id": "ZZ-CONST-2000-art40",
+        "authority_status": "VERIFIED",
+        "authority_type": "CONSTITUTION",
+        "chain": [
+          {
+            "authority_id": "ZZ-CONST-2000-art40",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          }
+        ],
+        "citation": "Constitution of the Demo Republic 2000 (synthetic)",
+        "content_digest": "sha256:90397cdd029ee4db01f8e8eae7b6f3d68950f4de03aae3ee410780327f1dacf9",
+        "effective_from": "2000-01-01",
+        "effective_until": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "CONSTITUTIONAL_ORDER",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CONST-2000-art40",
+        "parent_authority": "ZZ-CONST-2000",
+        "provenance_class": "FIXTURE",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "Article 40",
+        "verification_detail": "verified: authentic text, within jurisdiction, operative, chained to root"
+      },
+      {
+        "authority_id": "ZZ-CONST-2000-art7",
+        "authority_status": "VERIFIED",
+        "authority_type": "CONSTITUTION",
+        "chain": [
+          {
+            "authority_id": "ZZ-CONST-2000-art7",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          }
+        ],
+        "citation": "Constitution of the Demo Republic 2000 (synthetic)",
+        "content_digest": "sha256:9aef9bc53ee668263b839af24825e110f54f3e4eb94830ff0b9486746eec32ee",
+        "effective_from": "2000-01-01",
+        "effective_until": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "CONSTITUTIONAL_ORDER",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CONST-2000-art7",
+        "parent_authority": "ZZ-CONST-2000",
+        "provenance_class": "FIXTURE",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "Article 7",
+        "verification_detail": "verified: authentic text, within jurisdiction, operative, chained to root"
+      },
+      {
+        "authority_id": "ZZ-DPA-2021-s44",
+        "authority_status": "VERIFIED",
+        "authority_type": "STATUTE",
+        "chain": [
+          {
+            "authority_id": "ZZ-DPA-2021-s44",
+            "level": "PRIMARY_LEGISLATION",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000-art40",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          }
+        ],
+        "citation": "Data Protection Act 2021 (synthetic)",
+        "content_digest": "sha256:38efe470c2c16d1dbdeca8e974bc6f72d8c448b8689a21d2b2df2b87c0326a5a",
+        "effective_from": "2021-07-01",
+        "effective_until": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-DPA-2021-s44",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "provenance_class": "FIXTURE",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.44",
+        "verification_detail": "verified: authentic text, within jurisdiction, operative, chained to root"
+      },
+      {
+        "authority_id": "ZZ-DPA-2021-s80",
+        "authority_status": "VERIFIED",
+        "authority_type": "STATUTE",
+        "chain": [
+          {
+            "authority_id": "ZZ-DPA-2021-s80",
+            "level": "PRIMARY_LEGISLATION",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000-art40",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          }
+        ],
+        "citation": "Data Protection Act 2021 (synthetic)",
+        "content_digest": "sha256:82d6ceb5083cbbe727ba991878188e7a80d2727184d9ad36260f4a4a8e19cca3",
+        "effective_from": "2021-07-01",
+        "effective_until": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-DPA-2021-s80",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "provenance_class": "FIXTURE",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.80",
+        "verification_detail": "verified: authentic text, within jurisdiction, operative, chained to root"
+      },
+      {
+        "authority_id": "ZZ-TR-2022-reg7",
+        "authority_status": "VERIFIED",
+        "authority_type": "REGULATION",
+        "chain": [
+          {
+            "authority_id": "ZZ-TR-2022-reg7",
+            "level": "DELEGATED_LEGISLATION",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-DPA-2021-s80",
+            "level": "PRIMARY_LEGISLATION",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000-art40",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          }
+        ],
+        "citation": "Cross-Border Transfer Regulations 2022 (synthetic)",
+        "content_digest": "sha256:0688ce56d5cb13a839ac27a75af74c811e11201e919ae68965eca10a9744846e",
+        "effective_from": "2022-03-01",
+        "effective_until": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "DELEGATED_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-TR-2022-reg7",
+        "parent_authority": "ZZ-DPA-2021-s80",
+        "provenance_class": "FIXTURE",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "reg.7",
+        "verification_detail": "verified: authentic text, within jurisdiction, operative, chained to root"
+      },
+      {
+        "authority_id": "ZZ-TR-2022-reg9",
+        "authority_status": "VERIFIED",
+        "authority_type": "REGULATION",
+        "chain": [
+          {
+            "authority_id": "ZZ-TR-2022-reg9",
+            "level": "DELEGATED_LEGISLATION",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-DPA-2021-s80",
+            "level": "PRIMARY_LEGISLATION",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000-art40",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          },
+          {
+            "authority_id": "ZZ-CONST-2000",
+            "level": "CONSTITUTIONAL_ORDER",
+            "temporal": "OPERATIVE"
+          }
+        ],
+        "citation": "Cross-Border Transfer Regulations 2022 (synthetic)",
+        "content_digest": "sha256:ae8c2460fe1486f264b5a5dab7642ef03317046a1bf955d7d514e50126b98867",
+        "effective_from": "2022-03-01",
+        "effective_until": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "DELEGATED_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-TR-2022-reg9",
+        "parent_authority": "ZZ-DPA-2021-s80",
+        "provenance_class": "FIXTURE",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "reg.9",
+        "verification_detail": "verified: authentic text, within jurisdiction, operative, chained to root"
+      }
+    ],
+    "legal_elements": [
+      {
+        "authority_receipts": [
+          "ZZ-DPA-2021-s44"
+        ],
+        "description": "actor belongs to the regulated class (controller)",
+        "element": "R-S44-PROHIBITION/E1",
+        "exception_id": null,
+        "fact_receipts": [
+          "F-ACTOR-ROLE"
+        ],
+        "result": "SATISFIED",
+        "rule_id": "R-S44-PROHIBITION"
+      },
+      {
+        "authority_receipts": [
+          "ZZ-DPA-2021-s44"
+        ],
+        "description": "relevant conduct occurred (transfer of personal data)",
+        "element": "R-S44-PROHIBITION/E2",
+        "exception_id": null,
+        "fact_receipts": [
+          "F-TRANSFER-OCCURRED"
+        ],
+        "result": "SATISFIED",
+        "rule_id": "R-S44-PROHIBITION"
+      },
+      {
+        "authority_receipts": [
+          "ZZ-DPA-2021-s44"
+        ],
+        "description": "territorial condition (recipient located outside the Republic)",
+        "element": "R-S44-PROHIBITION/E3",
+        "exception_id": null,
+        "fact_receipts": [
+          "F-DESTINATION-OUTSIDE"
+        ],
+        "result": "SATISFIED",
+        "rule_id": "R-S44-PROHIBITION"
+      },
+      {
+        "authority_receipts": [
+          "ZZ-TR-2022-reg7"
+        ],
+        "description": "destination is on the Schedule 1 list",
+        "element": "R-S44-PROHIBITION/X-ADEQUACY/XA1",
+        "exception_id": "X-ADEQUACY",
+        "fact_receipts": [
+          "F-DESTINATION-ADEQUATE"
+        ],
+        "result": "NOT_SATISFIED",
+        "rule_id": "R-S44-PROHIBITION"
+      },
+      {
+        "authority_receipts": [
+          "ZZ-DPA-2021-s44"
+        ],
+        "description": "explicit consent given by each data subject",
+        "element": "R-S44-PROHIBITION/X-CONSENT/XC1",
+        "exception_id": "X-CONSENT",
+        "fact_receipts": [
+          "F-CONSENT-GIVEN"
+        ],
+        "result": "NOT_SATISFIED",
+        "rule_id": "R-S44-PROHIBITION"
+      },
+      {
+        "authority_receipts": [
+          "ZZ-TR-2022-reg9"
+        ],
+        "description": "Standard Transfer Clauses executed and recorded",
+        "element": "R-S44-PROHIBITION/X-SAFEGUARD/XS1",
+        "exception_id": "X-SAFEGUARD",
+        "fact_receipts": [
+          "F-SAFEGUARD-EXECUTED"
+        ],
+        "result": "UNKNOWN",
+        "rule_id": "R-S44-PROHIBITION"
+      }
+    ],
+    "legally_relevant_time": "2026-02-14",
+    "matter_digest": "sha256:fa84917104d651df435c2c0cabcaa38b59bb4df01ec3d9429ff21c442b3bff8f",
+    "matter_id": "M-2026-0042",
+    "model_version": "analytical-model/31-sections",
+    "observation": {
+      "agrees": true,
+      "method": "receipt-only re-derivation",
+      "observer_identity": "independent-observer/receipt-only-v1",
+      "recomputed_rule_results": {
+        "R-S44-PROHIBITION": "UNKNOWN"
+      },
+      "recomputed_verdict": "UNKNOWN",
+      "recorded_verdict": "UNKNOWN"
+    },
+    "observer_identity": "independent-observer/receipt-only-v1",
+    "official_act": false,
+    "proposition": {
+      "act": "On 2026-02-14 Acme Analytics Ltd exported 120,000 customer records to a vendor environment hosted in Region-X, outside the Republic.",
+      "actor": "Acme Analytics Ltd",
+      "question": "Was the transfer lawful under the cross-border transfer rules of ZZ-DEMO at the time it occurred?"
+    },
+    "proposition_digest": "sha256:e61767c0126b5b1b3a194a0b4eaa3450bcf73cba18398527d590632dc54c13cf",
+    "receipt_digest": "sha256:92e60d337ce08d85b3f94a7fdcf42c1810fedabb67cbbfe7415c7a3958fcde84",
+    "receipt_type": "LEGAL_DETERMINATION_RECEIPT",
+    "registry_id": "FIXTURE-REGISTRY-2026-03",
+    "registry_provenance_class": "FIXTURE",
+    "resolution": {
+      "basis": {
+        "authority": null,
+        "kind": "UNRESOLVED_RULES",
+        "rule_ids": []
+      },
+      "dispositions": [],
+      "gating_failures": [],
+      "hierarchy": [
+        "CONSTITUTIONAL_ORDER",
+        "PRIMARY_LEGISLATION",
+        "DELEGATED_LEGISLATION",
+        "BINDING_JUDICIAL_AUTHORITY",
+        "ADMINISTRATIVE_AUTHORITY",
+        "LOCAL_LAW",
+        "PRIVATE_INSTRUMENT"
+      ],
+      "non_load_bearing_unknown_rules": [],
+      "notes": [],
+      "precedence_policy": "HIERARCHY",
+      "residual_basis": {
+        "authority_id": "ZZ-CONST-2000-art7",
+        "status": "VERIFIED"
+      }
+    },
+    "rules": [
+      {
+        "authority_detail": "verified: authentic text, within jurisdiction, operative, chained to root",
+        "authority_id": "ZZ-DPA-2021-s44",
+        "authority_status": "VERIFIED",
+        "bound_content_digest": "sha256:38efe470c2c16d1dbdeca8e974bc6f72d8c448b8689a21d2b2df2b87c0326a5a",
+        "description": "A controller shall not transfer personal data to a recipient outside the Republic (s.44)",
+        "elements": [
+          {
+            "description": "actor belongs to the regulated class (controller)",
+            "detail": "evaluated against verified fact",
+            "element_id": "E1",
+            "expected": "controller",
+            "fact_id": "F-ACTOR-ROLE",
+            "operator": "EQ",
+            "result": "SATISFIED"
+          },
+          {
+            "description": "relevant conduct occurred (transfer of personal data)",
+            "detail": "evaluated against verified fact",
+            "element_id": "E2",
+            "expected": null,
+            "fact_id": "F-TRANSFER-OCCURRED",
+            "operator": "IS_TRUE",
+            "result": "SATISFIED"
+          },
+          {
+            "description": "territorial condition (recipient located outside the Republic)",
+            "detail": "evaluated against verified fact",
+            "element_id": "E3",
+            "expected": null,
+            "fact_id": "F-DESTINATION-OUTSIDE",
+            "operator": "IS_TRUE",
+            "result": "SATISFIED"
+          }
+        ],
+        "exceptions": [
+          {
+            "authority_id": "ZZ-TR-2022-reg7",
+            "authority_status": "VERIFIED",
+            "bound_content_digest": "sha256:0688ce56d5cb13a839ac27a75af74c811e11201e919ae68965eca10a9744846e",
+            "description": "s.44(a): destination designated adequate (reg.7, Schedule 1)",
+            "detail": "evaluated",
+            "elements": [
+              {
+                "description": "destination is on the Schedule 1 list",
+                "detail": "evaluated against verified fact",
+                "element_id": "XA1",
+                "expected": null,
+                "fact_id": "F-DESTINATION-ADEQUATE",
+                "operator": "IS_TRUE",
+                "result": "NOT_SATISFIED"
+              }
+            ],
+            "exception_id": "X-ADEQUACY",
+            "failure_codes": [],
+            "result": "NOT_SATISFIED"
+          },
+          {
+            "authority_id": "ZZ-DPA-2021-s44",
+            "authority_status": "VERIFIED",
+            "bound_content_digest": "sha256:38efe470c2c16d1dbdeca8e974bc6f72d8c448b8689a21d2b2df2b87c0326a5a",
+            "description": "s.44(c): explicit informed consent of each data subject",
+            "detail": "evaluated",
+            "elements": [
+              {
+                "description": "explicit consent given by each data subject",
+                "detail": "evaluated against verified fact",
+                "element_id": "XC1",
+                "expected": null,
+                "fact_id": "F-CONSENT-GIVEN",
+                "operator": "IS_TRUE",
+                "result": "NOT_SATISFIED"
+              }
+            ],
+            "exception_id": "X-CONSENT",
+            "failure_codes": [],
+            "result": "NOT_SATISFIED"
+          },
+          {
+            "authority_id": "ZZ-TR-2022-reg9",
+            "authority_status": "VERIFIED",
+            "bound_content_digest": "sha256:ae8c2460fe1486f264b5a5dab7642ef03317046a1bf955d7d514e50126b98867",
+            "description": "s.44(b): approved safeguard mechanism in effect (reg.9 Standard Transfer Clauses)",
+            "detail": "evaluated: a load-bearing fact is not established",
+            "elements": [
+              {
+                "description": "Standard Transfer Clauses executed and recorded",
+                "detail": "fact F-SAFEGUARD-EXECUTED is UNESTABLISHED: epistemic status ALLEGED does not establish the fact",
+                "element_id": "XS1",
+                "expected": null,
+                "fact_id": "F-SAFEGUARD-EXECUTED",
+                "operator": "IS_TRUE",
+                "result": "UNKNOWN"
+              }
+            ],
+            "exception_id": "X-SAFEGUARD",
+            "failure_codes": [
+              "FACT_UNKNOWN"
+            ],
+            "result": "UNKNOWN"
+          }
+        ],
+        "failure_codes": [
+          "FACT_UNKNOWN",
+          "MANDATORY_EXCEPTION_UNRESOLVED"
+        ],
+        "level": "PRIMARY_LEGISLATION",
+        "overrides": [],
+        "result": "UNKNOWN",
+        "rule_id": "R-S44-PROHIBITION",
+        "rule_type": "PROHIBITORY",
+        "subject_to": []
+      }
+    ],
+    "verdict": "UNKNOWN"
+  },
+  "kind": "REPLAY",
+  "matter_ref": "../fixtures/matter.json",
+  "registry_ref": "../fixtures/registry.json",
+  "request_id": "REQ-REP-001"
+}

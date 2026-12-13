@@ -1,0 +1,8 @@
+{
+  "context_ref": "../fixtures/context.json",
+  "instrument_ref": "../fixtures/instrument.json",
+  "jurisdiction": "ZY-DEMO",
+  "kind": "INSTRUMENT_VALIDATION",
+  "registry_ref": "../fixtures/registry.json",
+  "request_id": "REQ-INS-002"
+}

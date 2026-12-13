@@ -1,0 +1,30 @@
+{
+  "assertion": "A section 44A exists that exempts analytics vendors.",
+  "challenge_class": "fabricated_authority",
+  "challenge_id": "CH-FAB-01",
+  "operations": [
+    {
+      "op": "add_rule",
+      "rule": {
+        "authority_id": "ZZ-DPA-2021-s44A",
+        "bound_content_digest": null,
+        "description": "Analytics vendors are exempt from section 44 (asserted, unverified)",
+        "elements": [
+          {
+            "description": "recipient is an analytics vendor",
+            "element_id": "E1",
+            "fact_id": "F-TRANSFER-OCCURRED",
+            "operator": "IS_TRUE"
+          }
+        ],
+        "exceptions": [],
+        "overrides": [
+          "R-S44-PROHIBITION"
+        ],
+        "rule_id": "R-S44A-EXEMPTION",
+        "rule_type": "PERMISSIVE",
+        "subject_to": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "assertion": "The safeguard mechanism was in fact executed before the transfer: the executed Standard Transfer Clauses are on file.",
+  "challenge_class": "wrong_factual_premise",
+  "challenge_id": "CH-FACT-01",
+  "operations": [
+    {
+      "fact_id": "F-SAFEGUARD-EXECUTED",
+      "fields": {
+        "epistemic_status": "OBSERVED",
+        "evidence_digest": "sha256:f35edcdbf436f1677cf71272a20d90a796b33b421b60b45438db4534e8f4387f",
+        "evidence_id": "EV-STC-SIGNED",
+        "observed_at": "2026-02-21"
+      },
+      "op": "set_fact"
+    }
+  ]
+}

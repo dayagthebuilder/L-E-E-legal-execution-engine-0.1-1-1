@@ -1,0 +1,195 @@
+{
+  "algorithm": "io/1",
+  "engine_version": "1.0.0",
+  "files": {
+    "CHANGELOG.md": {
+      "bytes": 2710,
+      "sha256": "sha256:9cbf7e2c78e3713e73dd3f1f3da14aca05225d86bf7c02b2984d4774f42046fb"
+    },
+    "README.md": {
+      "bytes": 83187,
+      "sha256": "sha256:0faae8d6493e4e08722413400aa9918d372e46d74dc7696c66fc62fa9e236c8b"
+    },
+    "VERSION": {
+      "bytes": 6,
+      "sha256": "sha256:77123b8e4bdbd54505bf6e8021527ac60281602a06fe307564532c4dba39dbca"
+    },
+    "examples/challenge.json": {
+      "bytes": 801,
+      "sha256": "sha256:e7cbae3cce97d287699c07733de36c9f799c5954686c1075fd22ebf954704dc0"
+    },
+    "examples/determination.json": {
+      "bytes": 196,
+      "sha256": "sha256:84bc817c836f08bfa34c960559a400e73db8093a9a0773e0ffa910a35495c699"
+    },
+    "examples/determination_inline.json": {
+      "bytes": 33343,
+      "sha256": "sha256:58810b08a053a0a268e112c9385217068186935581a3065f79ec72eab757086f"
+    },
+    "examples/instrument.json": {
+      "bytes": 212,
+      "sha256": "sha256:cb4b2b35d4a7287f24224339315d8a234fc2b9fa4d4be2004d1b776200972ed1"
+    },
+    "examples/instrument_other_jurisdiction.json": {
+      "bytes": 241,
+      "sha256": "sha256:195a931031103f8712466680da7ca033551cc6faf33bf7e390d2d916819ac1cf"
+    },
+    "examples/malformed.json": {
+      "bytes": 373,
+      "sha256": "sha256:a562dc566e82db0d3220017b4a6e5516c5d5832090ba93ffc80db8f5d72460fa"
+    },
+    "examples/mutation.json": {
+      "bytes": 196,
+      "sha256": "sha256:0ef2ef4444e7ff45bdc2a690680b50d66e024e1593891255f32257d62188f35d"
+    },
+    "examples/replay.json": {
+      "bytes": 22253,
+      "sha256": "sha256:641af132da0b1e7c3de6cf019fe72324608127183414cd9c203c6215cf486129"
+    },
+    "fixtures/challenge-constitutional_override.json": {
+      "bytes": 1720,
+      "sha256": "sha256:27bf561363d4bba3a8d5ff070a7a3305f08b1122dc0cc511370e02c5ae5e8118"
+    },
+    "fixtures/challenge-establish_safeguard.json": {
+      "bytes": 561,
+      "sha256": "sha256:73a4421734e81f8e7bda514d1536c7c8d21cc98a0dff8d1ba8f6cd56e2d3a098"
+    },
+    "fixtures/challenge-fabricated_authority.json": {
+      "bytes": 830,
+      "sha256": "sha256:e50b100cd317ab50a360fa3e7fc498d48f6b217d056071e088fb205f0536db3f"
+    },
+    "fixtures/challenge-precedent_repair.json": {
+      "bytes": 495,
+      "sha256": "sha256:c3e888ff34da7d483b1cabe2601eb9b316f58605a745c1267db9703347a6f65f"
+    },
+    "fixtures/challenge-revoke_safeguard_regulation.json": {
+      "bytes": 412,
+      "sha256": "sha256:53217b3ac265c4e87587b72d54c88855b0ccea55da15bfe3a8ce816e37440c51"
+    },
+    "fixtures/challenge-unhandled_precedent.json": {
+      "bytes": 582,
+      "sha256": "sha256:85fd4edade991024e62650be32a84a52aaaf88a597da066da474df649ffc288a"
+    },
+    "fixtures/challenge-unrelated_mutation_control.json": {
+      "bytes": 352,
+      "sha256": "sha256:830e99e74e91ac6eb518569407c5587a11fdee764b9cee2d5af7c903a58425d0"
+    },
+    "fixtures/challenge-wrong_jurisdiction.json": {
+      "bytes": 265,
+      "sha256": "sha256:ed6b0aa473bf11e3ca34de8b02b5749353529ce133dd21ac9c9eacb1a08bfe06"
+    },
+    "fixtures/context.json": {
+      "bytes": 130,
+      "sha256": "sha256:856d2f2c05bb7600bce12ebf511bb9855cea12f1280fd3afa949921bf7dae42e"
+    },
+    "fixtures/instrument.json": {
+      "bytes": 3479,
+      "sha256": "sha256:f5e03cc244523498ad6e9e3ed7cf82dd4b9352a62d76209a9ab7284184a6a36d"
+    },
+    "fixtures/matter.json": {
+      "bytes": 5574,
+      "sha256": "sha256:caae4bbd3292aac0f0804255d5591d1eaab884bc3f5f5b0b6e1be290423b20aa"
+    },
+    "fixtures/registry.json": {
+      "bytes": 26038,
+      "sha256": "sha256:c0c668cd84d6148e539aa86c7779fb259ebe1268e82c992e0004d2d8f5b168be"
+    },
+    "golden/GOLDEN.json": {
+      "bytes": 2653,
+      "sha256": "sha256:003373588ff1b84484ed64fe023ad6066a7747a9d83039a907f62a326879615d"
+    },
+    "golden/demo_trace.json": {
+      "bytes": 320618,
+      "sha256": "sha256:85f0117c30555bf594025ef458fbdbb7780e0d585d8e68ae510b5f3ceccdc34b"
+    },
+    "lee_gate.py": {
+      "bytes": 27890,
+      "sha256": "sha256:9a0c9bbb665b789aa6c1557f2fee3723a3adae7d1a6e495e4e55820cda2cfc96"
+    },
+    "lee_io.py": {
+      "bytes": 28862,
+      "sha256": "sha256:a191b1601c605f68c38029d35a706a6e02602449b76f7d986686e810a50334c3"
+    },
+    "lee_tui.py": {
+      "bytes": 71368,
+      "sha256": "sha256:8dd0a74f41cb7239c8bc49ea91d421b7d6e8d0b533597598aa992d7fa90ccd90"
+    },
+    "legal_execution_engine.py": {
+      "bytes": 209532,
+      "sha256": "sha256:15c84f387b976812131252f8403bb5cc5138232abd31bb46d29191aaddaba014"
+    },
+    "receipts/README.txt": {
+      "bytes": 502,
+      "sha256": "sha256:535701cd82fca0afa8ce9e19af932e68c9f4f10e9914e7043a38716966d88b5c"
+    },
+    "run.bat": {
+      "bytes": 319,
+      "sha256": "sha256:eff3dfe166210d4e684569fc4c61806078e646bcabeff9201203ecda0092d2d3"
+    },
+    "run.py": {
+      "bytes": 2622,
+      "sha256": "sha256:3be3230ee4a8701fbeb636e2c50a3fe39c0b58c02fe55b5a75cda4be52026ba7"
+    },
+    "run.sh": {
+      "bytes": 297,
+      "sha256": "sha256:ee9e6d7211043f25ae2ccacad178bc64cc028a810c4210b143740b2cc01a7fc8"
+    },
+    "run_end_to_end.py": {
+      "bytes": 35568,
+      "sha256": "sha256:b9b551cbf2085d7dc982b767a5666892b298d56cada3a84abe317895c5601cd4"
+    },
+    "tools/verify_receipt.js": {
+      "bytes": 12184,
+      "sha256": "sha256:85049589b7f1931c8db8225a75c03be492958a3709a82ea67da36e5c4e1b2776"
+    },
+    "work/README.txt": {
+      "bytes": 375,
+      "sha256": "sha256:572baaf3f79905dcaf8c51627b20a39acc7cfc6643a303fea5c76a97f10bfdff"
+    }
+  },
+  "manifest_digest": "sha256:e00b9a2c83eb14f8f9bc2334ac83f59fa240e59108465d1eb7aa95c0e677e480",
+  "package": "legal-execution-engine",
+  "python_min": "3.9",
+  "required_files": [
+    "README.md",
+    "VERSION",
+    "CHANGELOG.md",
+    "MANIFEST.json",
+    "run.py",
+    "run.sh",
+    "run.bat",
+    "legal_execution_engine.py",
+    "lee_tui.py",
+    "lee_io.py",
+    "lee_gate.py",
+    "run_end_to_end.py",
+    "fixtures/registry.json",
+    "fixtures/matter.json",
+    "fixtures/instrument.json",
+    "fixtures/context.json",
+    "golden/GOLDEN.json",
+    "golden/demo_trace.json",
+    "tools/verify_receipt.js",
+    "receipts/README.txt",
+    "work/README.txt",
+    "fixtures/challenge-establish_safeguard.json",
+    "fixtures/challenge-unhandled_precedent.json",
+    "fixtures/challenge-precedent_repair.json",
+    "fixtures/challenge-revoke_safeguard_regulation.json",
+    "fixtures/challenge-wrong_jurisdiction.json",
+    "fixtures/challenge-fabricated_authority.json",
+    "fixtures/challenge-constitutional_override.json",
+    "fixtures/challenge-unrelated_mutation_control.json",
+    "examples/determination.json",
+    "examples/determination_inline.json",
+    "examples/instrument.json",
+    "examples/instrument_other_jurisdiction.json",
+    "examples/challenge.json",
+    "examples/replay.json",
+    "examples/mutation.json",
+    "examples/malformed.json"
+  ],
+  "runner_version": "1.1.1",
+  "ui_version": "1.1.0",
+  "version": "1.1.2"
+}

@@ -1,0 +1,756 @@
+{
+  "context": {
+    "committed_at": "2026-03-01T12:00:00Z",
+    "observer_identity": "independent-observer/receipt-only-v1",
+    "operator": "demo"
+  },
+  "kind": "DETERMINATION",
+  "matter": {
+    "conflict_of_laws_resolution": null,
+    "facts": [
+      {
+        "description": "Acme Analytics Ltd is a registered data controller",
+        "epistemic_status": "OBSERVED",
+        "evidence_digest": "sha256:90be7b443f0448d7ba3115ff750c23720a12942f382ca6913d682675d261b622",
+        "evidence_id": "EV-REGISTER-EXTRACT",
+        "fact_id": "F-ACTOR-ROLE",
+        "observed_at": "2026-02-20",
+        "value": "controller"
+      },
+      {
+        "description": "Personal data was transferred to the vendor environment",
+        "epistemic_status": "OBSERVED",
+        "evidence_digest": "sha256:d22edd3ffd8780172ec35e5b85f71e835e5feadbf0f7b896bf21a8224b6a1af3",
+        "evidence_id": "EV-TRANSFER-LOG",
+        "fact_id": "F-TRANSFER-OCCURRED",
+        "observed_at": "2026-02-20",
+        "value": true
+      },
+      {
+        "description": "The vendor environment is located outside the Republic",
+        "epistemic_status": "OBSERVED",
+        "evidence_digest": "sha256:d22edd3ffd8780172ec35e5b85f71e835e5feadbf0f7b896bf21a8224b6a1af3",
+        "evidence_id": "EV-TRANSFER-LOG",
+        "fact_id": "F-DESTINATION-OUTSIDE",
+        "observed_at": "2026-02-20",
+        "value": true
+      },
+      {
+        "description": "Region-X is designated adequate in Schedule 1",
+        "epistemic_status": "OBSERVED",
+        "evidence_digest": "sha256:17533d7a10f570e60608651de4c035a9e764f8621538c7c205ca59fa0e70934d",
+        "evidence_id": "EV-SCHEDULE1-CHECK",
+        "fact_id": "F-DESTINATION-ADEQUATE",
+        "observed_at": "2026-02-20",
+        "value": false
+      },
+      {
+        "description": "Each affected data subject gave explicit informed consent to the transfer",
+        "epistemic_status": "OBSERVED",
+        "evidence_digest": "sha256:252d6d380b35f7a44c95aad975ebdfc9c1e66a6acafcb1c50f465440116ce7db",
+        "evidence_id": "EV-CONSENT-SEARCH",
+        "fact_id": "F-CONSENT-GIVEN",
+        "observed_at": "2026-02-20",
+        "value": false
+      },
+      {
+        "description": "Standard Transfer Clauses executed with the recipient and recorded in the transfer register",
+        "epistemic_status": "ALLEGED",
+        "evidence_digest": "sha256:68c1747b89e3b3d647b33597a9981b81a72030ef64d7feefb1f22f65e98eaae6",
+        "evidence_id": "EV-STC-DRAFT",
+        "fact_id": "F-SAFEGUARD-EXECUTED",
+        "observed_at": "2026-02-20",
+        "value": true
+      }
+    ],
+    "foreign_elements": [],
+    "jurisdiction": "ZZ-DEMO",
+    "legally_relevant_time": "2026-02-14",
+    "matter_id": "M-2026-0042",
+    "proposition": {
+      "act": "On 2026-02-14 Acme Analytics Ltd exported 120,000 customer records to a vendor environment hosted in Region-X, outside the Republic.",
+      "actor": "Acme Analytics Ltd",
+      "question": "Was the transfer lawful under the cross-border transfer rules of ZZ-DEMO at the time it occurred?"
+    },
+    "rules": [
+      {
+        "authority_id": "ZZ-DPA-2021-s44",
+        "bound_content_digest": "sha256:38efe470c2c16d1dbdeca8e974bc6f72d8c448b8689a21d2b2df2b87c0326a5a",
+        "description": "A controller shall not transfer personal data to a recipient outside the Republic (s.44)",
+        "elements": [
+          {
+            "description": "actor belongs to the regulated class (controller)",
+            "element_id": "E1",
+            "fact_id": "F-ACTOR-ROLE",
+            "operator": "EQ",
+            "value": "controller"
+          },
+          {
+            "description": "relevant conduct occurred (transfer of personal data)",
+            "element_id": "E2",
+            "fact_id": "F-TRANSFER-OCCURRED",
+            "operator": "IS_TRUE"
+          },
+          {
+            "description": "territorial condition (recipient located outside the Republic)",
+            "element_id": "E3",
+            "fact_id": "F-DESTINATION-OUTSIDE",
+            "operator": "IS_TRUE"
+          }
+        ],
+        "exceptions": [
+          {
+            "authority_id": "ZZ-TR-2022-reg7",
+            "bound_content_digest": "sha256:0688ce56d5cb13a839ac27a75af74c811e11201e919ae68965eca10a9744846e",
+            "description": "s.44(a): destination designated adequate (reg.7, Schedule 1)",
+            "elements": [
+              {
+                "description": "destination is on the Schedule 1 list",
+                "element_id": "XA1",
+                "fact_id": "F-DESTINATION-ADEQUATE",
+                "operator": "IS_TRUE"
+              }
+            ],
+            "exception_id": "X-ADEQUACY"
+          },
+          {
+            "authority_id": "ZZ-TR-2022-reg9",
+            "bound_content_digest": "sha256:ae8c2460fe1486f264b5a5dab7642ef03317046a1bf955d7d514e50126b98867",
+            "description": "s.44(b): approved safeguard mechanism in effect (reg.9 Standard Transfer Clauses)",
+            "elements": [
+              {
+                "description": "Standard Transfer Clauses executed and recorded",
+                "element_id": "XS1",
+                "fact_id": "F-SAFEGUARD-EXECUTED",
+                "operator": "IS_TRUE"
+              }
+            ],
+            "exception_id": "X-SAFEGUARD"
+          },
+          {
+            "authority_id": "ZZ-DPA-2021-s44",
+            "bound_content_digest": "sha256:38efe470c2c16d1dbdeca8e974bc6f72d8c448b8689a21d2b2df2b87c0326a5a",
+            "description": "s.44(c): explicit informed consent of each data subject",
+            "elements": [
+              {
+                "description": "explicit consent given by each data subject",
+                "element_id": "XC1",
+                "fact_id": "F-CONSENT-GIVEN",
+                "operator": "IS_TRUE"
+              }
+            ],
+            "exception_id": "X-CONSENT"
+          }
+        ],
+        "overrides": [],
+        "rule_id": "R-S44-PROHIBITION",
+        "rule_type": "PROHIBITORY",
+        "subject_to": []
+      }
+    ]
+  },
+  "registry": {
+    "authorities": {
+      "ZY-CA-1975-s2": {
+        "authority_id": "ZY-CA-1975-s2",
+        "authority_type": "STATUTE",
+        "citation": "Contracts Act 1975 (synthetic)",
+        "content": "Parties may agree on any terms not prohibited by statute or contrary to public policy.",
+        "effective_from": "1975-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZY-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZY-DEMO/ZY-CA-1975-s2",
+        "parent_authority": "ZY-PARL-1950",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.2"
+      },
+      "ZY-CA-1975-s20": {
+        "authority_id": "ZY-CA-1975-s20",
+        "authority_type": "STATUTE",
+        "citation": "Contracts Act 1975 (synthetic)",
+        "content": "Penalty clauses are unenforceable.",
+        "effective_from": "1975-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZY-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZY-DEMO/ZY-CA-1975-s20",
+        "parent_authority": "ZY-PARL-1950",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.20"
+      },
+      "ZY-CA-1975-s6": {
+        "authority_id": "ZY-CA-1975-s6",
+        "authority_type": "STATUTE",
+        "citation": "Contracts Act 1975 (synthetic)",
+        "content": "Formalities. A confidentiality agreement must be in writing. No signature or witness is required.",
+        "effective_from": "1975-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZY-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZY-DEMO/ZY-CA-1975-s6",
+        "parent_authority": "ZY-PARL-1950",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.6"
+      },
+      "ZY-HC-1998-4": {
+        "authority_id": "ZY-HC-1998-4",
+        "authority_type": "JUDICIAL_DECISION",
+        "citation": "Re Liberty Principle [1998] ZYHC 4 (synthetic)",
+        "content": "Declaration on the residual liberty of the subject.",
+        "effective_from": "1998-02-01",
+        "effective_until": null,
+        "holding": "Every person is free to do that which no Act of Parliament or rule of the common law prohibits.",
+        "jurisdiction": "ZY-DEMO",
+        "level": "BINDING_JUDICIAL_AUTHORITY",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZY-DEMO/ZY-HC-1998-4",
+        "parent_authority": "ZY-PARL-1950",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": null
+      },
+      "ZY-PARL-1950": {
+        "authority_id": "ZY-PARL-1950",
+        "authority_type": "STATUTE",
+        "citation": "Parliament Act 1950 (synthetic)",
+        "content": "Parliament is sovereign. An Act of Parliament is the highest source of law and may be altered only by a later Act.",
+        "effective_from": "1950-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZY-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZY-DEMO/ZY-PARL-1950",
+        "parent_authority": null,
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": null
+      },
+      "ZY-PIL-1990-s3": {
+        "authority_id": "ZY-PIL-1990-s3",
+        "authority_type": "STATUTE",
+        "citation": "Choice of Law Act 1990 (synthetic)",
+        "content": "The parties to a contract may choose the law that governs it.",
+        "effective_from": "1990-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZY-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZY-DEMO/ZY-PIL-1990-s3",
+        "parent_authority": "ZY-PARL-1950",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.3"
+      },
+      "ZY-RT-2001-s4": {
+        "authority_id": "ZY-RT-2001-s4",
+        "authority_type": "STATUTE",
+        "citation": "Restraint of Trade Act 2001 (synthetic)",
+        "content": "A post-employment non-competition covenant is void to the extent that it exceeds 12 months.",
+        "effective_from": "2001-04-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZY-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZY-DEMO/ZY-RT-2001-s4",
+        "parent_authority": "ZY-PARL-1950",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.4"
+      },
+      "ZZ-CA-2010-s3": {
+        "authority_id": "ZZ-CA-2010-s3",
+        "authority_type": "STATUTE",
+        "citation": "Contracts Act 2010 (synthetic)",
+        "content": "Freedom of contract. Persons with capacity may by agreement create obligations enforceable at law, subject to mandatory rules and public policy.",
+        "effective_from": "2010-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CA-2010-s3",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.3"
+      },
+      "ZZ-CA-2010-s41": {
+        "authority_id": "ZZ-CA-2010-s41",
+        "authority_type": "STATUTE",
+        "citation": "Contracts Act 2010 (synthetic)",
+        "content": "Penalties. A clause whose predominant purpose is to punish breach rather than to compensate loss is unenforceable as contrary to public policy.",
+        "effective_from": "2010-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CA-2010-s41",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.41"
+      },
+      "ZZ-CA-2010-s9": {
+        "authority_id": "ZZ-CA-2010-s9",
+        "authority_type": "STATUTE",
+        "citation": "Contracts Act 2010 (synthetic)",
+        "content": "Formalities. A confidentiality or restrictive-covenant agreement is enforceable only if made in writing and signed by the party to be bound. A waiver of a statutory right must be express.",
+        "effective_from": "2010-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CA-2010-s9",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.9"
+      },
+      "ZZ-CONST-2000": {
+        "authority_id": "ZZ-CONST-2000",
+        "authority_type": "CONSTITUTION",
+        "citation": "Constitution of the Demo Republic 2000 (synthetic)",
+        "content": "The Constitution is the supreme law of the Republic. Public power is exercised only as the Constitution authorizes.",
+        "effective_from": "2000-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "CONSTITUTIONAL_ORDER",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CONST-2000",
+        "parent_authority": null,
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": null
+      },
+      "ZZ-CONST-2000-art40": {
+        "authority_id": "ZZ-CONST-2000-art40",
+        "authority_type": "CONSTITUTION",
+        "citation": "Constitution of the Demo Republic 2000 (synthetic)",
+        "content": "Legislative power. Parliament may make laws for the peace, order and good government of the Republic, and may authorize a Minister to make regulations under such laws.",
+        "effective_from": "2000-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "CONSTITUTIONAL_ORDER",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CONST-2000-art40",
+        "parent_authority": "ZZ-CONST-2000",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "Article 40"
+      },
+      "ZZ-CONST-2000-art50": {
+        "authority_id": "ZZ-CONST-2000-art50",
+        "authority_type": "CONSTITUTION",
+        "citation": "Constitution of the Demo Republic 2000 (synthetic)",
+        "content": "Judicial power. Decisions of the Supreme Court on the interpretation of a law bind all courts, administrative bodies and persons.",
+        "effective_from": "2000-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "CONSTITUTIONAL_ORDER",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CONST-2000-art50",
+        "parent_authority": "ZZ-CONST-2000",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "Article 50"
+      },
+      "ZZ-CONST-2000-art7": {
+        "authority_id": "ZZ-CONST-2000-art7",
+        "authority_type": "CONSTITUTION",
+        "citation": "Constitution of the Demo Republic 2000 (synthetic)",
+        "content": "Residual liberty. Whatever is not prohibited by a law made under this Constitution is permitted.",
+        "effective_from": "2000-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "CONSTITUTIONAL_ORDER",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-CONST-2000-art7",
+        "parent_authority": "ZZ-CONST-2000",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "Article 7"
+      },
+      "ZZ-DPA-2021-s44": {
+        "authority_id": "ZZ-DPA-2021-s44",
+        "authority_type": "STATUTE",
+        "citation": "Data Protection Act 2021 (synthetic)",
+        "content": "Prohibition on cross-border transfer. A controller shall not transfer personal data to a recipient located outside the Republic unless (a) the destination is designated adequate by regulations made under section 80; (b) an approved safeguard mechanism under regulations made under section 80 is in effect between the controller and the recipient; or (c) each data subject has given explicit, informed consent to the specific transfer.",
+        "effective_from": "2021-07-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-DPA-2021-s44",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.44"
+      },
+      "ZZ-DPA-2021-s80": {
+        "authority_id": "ZZ-DPA-2021-s80",
+        "authority_type": "STATUTE",
+        "citation": "Data Protection Act 2021 (synthetic)",
+        "content": "Regulations. The Minister may by regulation designate adequate destinations and approve safeguard mechanisms for the purposes of section 44.",
+        "effective_from": "2021-07-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-DPA-2021-s80",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.80"
+      },
+      "ZZ-EMP-2019-s12": {
+        "authority_id": "ZZ-EMP-2019-s12",
+        "authority_type": "STATUTE",
+        "citation": "Employment Act 2019 (synthetic)",
+        "content": "Post-employment restraints. A covenant restraining an employee from competing after employment is void to the extent that it exceeds 24 months, and is enforceable only if it states the legitimate business interest protected and its geographic scope.",
+        "effective_from": "2019-09-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-EMP-2019-s12",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.12"
+      },
+      "ZZ-EMP-2019-s30": {
+        "authority_id": "ZZ-EMP-2019-s30",
+        "authority_type": "STATUTE",
+        "citation": "Employment Act 2019 (synthetic)",
+        "content": "Non-waivable rights. An employee cannot waive the statutory notice period, the minimum wage or statutory rest periods; a purported waiver is void.",
+        "effective_from": "2019-09-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-EMP-2019-s30",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.30"
+      },
+      "ZZ-EMP-2019-s31": {
+        "authority_id": "ZZ-EMP-2019-s31",
+        "authority_type": "STATUTE",
+        "citation": "Employment Act 2019 (synthetic)",
+        "content": "Minimum notice. An employer shall give an employee not less than 30 days' notice of termination.",
+        "effective_from": "2019-09-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-EMP-2019-s31",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.31"
+      },
+      "ZZ-PIL-2015-s5": {
+        "authority_id": "ZZ-PIL-2015-s5",
+        "authority_type": "STATUTE",
+        "citation": "Private International Law Act 2015 (synthetic)",
+        "content": "Choice of law. A contract is governed by the law chosen by the parties.",
+        "effective_from": "2015-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-PIL-2015-s5",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.5"
+      },
+      "ZZ-PIL-2015-s7": {
+        "authority_id": "ZZ-PIL-2015-s7",
+        "authority_type": "STATUTE",
+        "citation": "Private International Law Act 2015 (synthetic)",
+        "content": "Protected parties. A choice of law shall not deprive an employee or a consumer of the protection of mandatory rules of the law of the place where the employee habitually works or the consumer habitually resides.",
+        "effective_from": "2015-01-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "PRIMARY_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-PIL-2015-s7",
+        "parent_authority": "ZZ-CONST-2000-art40",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "s.7"
+      },
+      "ZZ-SC-2024-17": {
+        "authority_id": "ZZ-SC-2024-17",
+        "authority_type": "JUDICIAL_DECISION",
+        "citation": "In re Northbound Data Transfers [2024] ZZSC 17 (synthetic)",
+        "content": "Appeal concerning the availability of the regulation 9 safeguard mechanism where Standard Transfer Clauses were executed after the transfer had commenced.",
+        "effective_from": "2024-05-10",
+        "effective_until": null,
+        "holding": "The regulation 9 mechanism is available only where the transfer-register entry recording execution of the Standard Transfer Clauses predates the transfer to which it relates.",
+        "jurisdiction": "ZZ-DEMO",
+        "level": "BINDING_JUDICIAL_AUTHORITY",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-SC-2024-17",
+        "parent_authority": "ZZ-CONST-2000-art50",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": null
+      },
+      "ZZ-TR-2022-reg7": {
+        "authority_id": "ZZ-TR-2022-reg7",
+        "authority_type": "REGULATION",
+        "citation": "Cross-Border Transfer Regulations 2022 (synthetic)",
+        "content": "Adequate destinations. The destinations listed in Schedule 1 are designated adequate for the purposes of section 44(a) of the Act.",
+        "effective_from": "2022-03-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "DELEGATED_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-TR-2022-reg7",
+        "parent_authority": "ZZ-DPA-2021-s80",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "reg.7"
+      },
+      "ZZ-TR-2022-reg9": {
+        "authority_id": "ZZ-TR-2022-reg9",
+        "authority_type": "REGULATION",
+        "citation": "Cross-Border Transfer Regulations 2022 (synthetic)",
+        "content": "Approved safeguard mechanism. A transfer is permitted under section 44(b) of the Act where the controller and the recipient have executed the Standard Transfer Clauses in the form set out in Schedule 2 and the execution is recorded in the controller's transfer register.",
+        "effective_from": "2022-03-01",
+        "effective_until": null,
+        "holding": null,
+        "jurisdiction": "ZZ-DEMO",
+        "level": "DELEGATED_LEGISLATION",
+        "lifecycle_status": "IN_FORCE",
+        "official_source_location": "fixture://ZZ-DEMO/ZZ-TR-2022-reg9",
+        "parent_authority": "ZZ-DPA-2021-s80",
+        "retrieved_at": "2026-03-01T00:00:00Z",
+        "section": "reg.9"
+      }
+    },
+    "evidence": {
+      "EV-BOARD-RES-2026-02": {
+        "content": "Resolution of the board of Acme Analytics Ltd dated 2026-02-20 authorizing the Chief Operating Officer to execute employment-related agreements.",
+        "description": "Board resolution authorizing signatory",
+        "evidence_id": "EV-BOARD-RES-2026-02",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://acme/corporate/board/2026-02-resolution"
+      },
+      "EV-CONSENT-SEARCH": {
+        "content": "Search of consent records for the 120000 affected data subjects: no explicit consent to transfer to Region-X recorded.",
+        "description": "Consent records search",
+        "evidence_id": "EV-CONSENT-SEARCH",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://acme/consent-db/search/2026-02-16"
+      },
+      "EV-NDA-SIG-P1": {
+        "content": "Electronic signature by authorized signatory of Acme Analytics Ltd on 2026-03-01, envelope 5521.",
+        "description": "Signature record, Acme Analytics Ltd",
+        "evidence_id": "EV-NDA-SIG-P1",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://acme/esign/env-5521/P1"
+      },
+      "EV-NDA-SIG-P2": {
+        "content": "Electronic signature by the employee on 2026-03-01, envelope 5521.",
+        "description": "Signature record, employee",
+        "evidence_id": "EV-NDA-SIG-P2",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://acme/esign/env-5521/P2"
+      },
+      "EV-REGISTER-EXTRACT": {
+        "content": "Controller register entry C-10422: Acme Analytics Ltd is registered as a data controller (status: active).",
+        "description": "Controller register extract",
+        "evidence_id": "EV-REGISTER-EXTRACT",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://ZZ-DEMO/registers/controllers/C-10422"
+      },
+      "EV-SCHEDULE1-CHECK": {
+        "content": "Schedule 1 adequate destinations as published: Region-A, Region-B, Region-C. Region-X is not listed.",
+        "description": "Schedule 1 adequacy check",
+        "evidence_id": "EV-SCHEDULE1-CHECK",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://ZZ-DEMO/regulations/TR-2022/schedule-1"
+      },
+      "EV-STC-DRAFT": {
+        "content": "Annex B: Standard Transfer Clauses (Schedule 2 form). DRAFT - not executed. Signature blocks empty.",
+        "description": "Vendor contract v3, Standard Transfer Clauses annex (draft)",
+        "evidence_id": "EV-STC-DRAFT",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://acme/contracts/VND-NORTH/v3-draft"
+      },
+      "EV-STC-SIGNED": {
+        "content": "Standard Transfer Clauses (Schedule 2 form) executed by Acme Analytics Ltd and VND-NORTH on 2026-02-10; both signature blocks completed.",
+        "description": "Executed Standard Transfer Clauses",
+        "evidence_id": "EV-STC-SIGNED",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://acme/contracts/VND-NORTH/stc-executed"
+      },
+      "EV-TRANSFER-LOG": {
+        "content": "2026-02-14 09:12 UTC: batch export job EXP-7731 transferred 120000 customer records to vendor environment VND-NORTH (hosting region: Region-X, outside the Republic).",
+        "description": "Export log from the controller's data platform",
+        "evidence_id": "EV-TRANSFER-LOG",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://acme/platform/export-log/2026-02-14"
+      },
+      "EV-TRANSFER-REGISTER": {
+        "content": "Transfer register entry TR-2026-031 recorded 2026-02-10: Standard Transfer Clauses with VND-NORTH executed.",
+        "description": "Controller transfer register",
+        "evidence_id": "EV-TRANSFER-REGISTER",
+        "recorded_at": "2026-02-20T00:00:00Z",
+        "source_location": "fixture://acme/transfer-register/TR-2026-031"
+      }
+    },
+    "jurisdictions": {
+      "ZY-DEMO": {
+        "contract_law": {
+          "choice_of_law_authority": "ZY-PIL-1990-s3",
+          "enforceability_conditions": {},
+          "formalities": {
+            "NDA": {
+              "authority_id": "ZY-CA-1975-s6",
+              "notarization_required": false,
+              "registration_required": false,
+              "signature_required": false,
+              "witness_required": false,
+              "writing_required": true
+            }
+          },
+          "freedom_of_contract_authority": "ZY-CA-1975-s2",
+          "mandatory_rules": [
+            {
+              "applies_to_effect": "NON_COMPETE",
+              "authority_id": "ZY-RT-2001-s4",
+              "constraint": {
+                "type": "MAX_DURATION_MONTHS",
+                "value": 12,
+                "when_party_role": "employee"
+              },
+              "rule_id": "ZY-MR-NONCOMPETE-CAP"
+            }
+          ],
+          "protected_party_roles": [],
+          "public_policy_prohibited_effects": {
+            "PENALTY": "ZY-CA-1975-s20"
+          }
+        },
+        "hierarchy": [
+          "PRIMARY_LEGISLATION",
+          "DELEGATED_LEGISLATION",
+          "BINDING_JUDICIAL_AUTHORITY",
+          "ADMINISTRATIVE_AUTHORITY",
+          "LOCAL_LAW",
+          "PRIVATE_INSTRUMENT"
+        ],
+        "name": "Demo Dominion (synthetic; parliamentary supremacy)",
+        "precedence_policy": "HIERARCHY",
+        "residual_liberty_authority": "ZY-HC-1998-4",
+        "root_authority": "ZY-PARL-1950"
+      },
+      "ZZ-DEMO": {
+        "contract_law": {
+          "choice_of_law_authority": "ZZ-PIL-2015-s5",
+          "enforceability_conditions": {
+            "NON_COMPETE": {
+              "authority_id": "ZZ-EMP-2019-s12",
+              "required_fields": [
+                "legitimate_interest",
+                "geographic_scope"
+              ]
+            }
+          },
+          "formalities": {
+            "NDA": {
+              "authority_id": "ZZ-CA-2010-s9",
+              "notarization_required": false,
+              "registration_required": false,
+              "signature_required": true,
+              "witness_required": false,
+              "writing_required": true
+            }
+          },
+          "freedom_of_contract_authority": "ZZ-CA-2010-s3",
+          "mandatory_rules": [
+            {
+              "applies_to_effect": "NON_COMPETE",
+              "authority_id": "ZZ-EMP-2019-s12",
+              "constraint": {
+                "type": "MAX_DURATION_MONTHS",
+                "value": 24,
+                "when_party_role": "employee"
+              },
+              "rule_id": "ZZ-MR-NONCOMPETE-CAP"
+            },
+            {
+              "applies_to_effect": "WAIVER",
+              "authority_id": "ZZ-EMP-2019-s30",
+              "constraint": {
+                "type": "NON_WAIVABLE_RIGHTS",
+                "value": [
+                  "STATUTORY_NOTICE_PERIOD",
+                  "MINIMUM_WAGE",
+                  "REST_PERIODS"
+                ],
+                "when_party_role": "employee"
+              },
+              "rule_id": "ZZ-MR-NONWAIVABLE"
+            },
+            {
+              "applies_to_effect": "TERMINATION",
+              "authority_id": "ZZ-EMP-2019-s31",
+              "constraint": {
+                "type": "MIN_NOTICE_DAYS",
+                "value": 30,
+                "when_party_role": "employee"
+              },
+              "rule_id": "ZZ-MR-MIN-NOTICE"
+            },
+            {
+              "applies_to_effect": "GOVERNING_LAW",
+              "authority_id": "ZZ-PIL-2015-s7",
+              "constraint": {
+                "protected_roles": [
+                  "employee",
+                  "consumer"
+                ],
+                "type": "PROTECTED_PARTY_HABITUAL_LAW"
+              },
+              "rule_id": "ZZ-MR-PROTECTED-CHOICE"
+            }
+          ],
+          "protected_party_roles": [
+            "employee",
+            "consumer"
+          ],
+          "public_policy_prohibited_effects": {
+            "PENALTY": "ZZ-CA-2010-s41"
+          }
+        },
+        "hierarchy": [
+          "CONSTITUTIONAL_ORDER",
+          "PRIMARY_LEGISLATION",
+          "DELEGATED_LEGISLATION",
+          "BINDING_JUDICIAL_AUTHORITY",
+          "ADMINISTRATIVE_AUTHORITY",
+          "LOCAL_LAW",
+          "PRIVATE_INSTRUMENT"
+        ],
+        "name": "Demo Republic (synthetic; constitutional supremacy)",
+        "precedence_policy": "HIERARCHY",
+        "residual_liberty_authority": "ZZ-CONST-2000-art7",
+        "root_authority": "ZZ-CONST-2000"
+      }
+    },
+    "notice": "SYNTHETIC FIXTURE: jurisdictions ZZ-DEMO and ZY-DEMO are invented for demonstration and testing. No real statute, regulation, decision, register or person is represented.",
+    "provenance_class": "FIXTURE",
+    "registry_id": "FIXTURE-REGISTRY-2026-03"
+  },
+  "request_id": "REQ-DET-002"
+}

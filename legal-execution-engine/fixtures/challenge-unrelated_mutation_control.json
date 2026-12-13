@@ -1,0 +1,14 @@
+{
+  "assertion": "Control: an authority the matter never touches is altered; nothing should change.",
+  "challenge_class": "wrong_authority",
+  "challenge_id": "CH-CTRL-01",
+  "operations": [
+    {
+      "authority_id": "ZZ-CA-2010-s41",
+      "fields": {
+        "content": "Penalties. [CONTROL EDIT]"
+      },
+      "op": "set_authority"
+    }
+  ]
+}

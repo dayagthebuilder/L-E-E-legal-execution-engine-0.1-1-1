@@ -1,0 +1,13 @@
+{
+  "assertion": "The matter should be assessed under ZY-DEMO law.",
+  "challenge_class": "wrong_jurisdiction",
+  "challenge_id": "CH-JUR-01",
+  "operations": [
+    {
+      "fields": {
+        "jurisdiction": "ZY-DEMO"
+      },
+      "op": "set_matter"
+    }
+  ]
+}

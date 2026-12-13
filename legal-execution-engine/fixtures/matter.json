@@ -1,0 +1,144 @@
+{
+  "conflict_of_laws_resolution": null,
+  "facts": [
+    {
+      "description": "Acme Analytics Ltd is a registered data controller",
+      "epistemic_status": "OBSERVED",
+      "evidence_digest": "sha256:90be7b443f0448d7ba3115ff750c23720a12942f382ca6913d682675d261b622",
+      "evidence_id": "EV-REGISTER-EXTRACT",
+      "fact_id": "F-ACTOR-ROLE",
+      "observed_at": "2026-02-20",
+      "value": "controller"
+    },
+    {
+      "description": "Personal data was transferred to the vendor environment",
+      "epistemic_status": "OBSERVED",
+      "evidence_digest": "sha256:d22edd3ffd8780172ec35e5b85f71e835e5feadbf0f7b896bf21a8224b6a1af3",
+      "evidence_id": "EV-TRANSFER-LOG",
+      "fact_id": "F-TRANSFER-OCCURRED",
+      "observed_at": "2026-02-20",
+      "value": true
+    },
+    {
+      "description": "The vendor environment is located outside the Republic",
+      "epistemic_status": "OBSERVED",
+      "evidence_digest": "sha256:d22edd3ffd8780172ec35e5b85f71e835e5feadbf0f7b896bf21a8224b6a1af3",
+      "evidence_id": "EV-TRANSFER-LOG",
+      "fact_id": "F-DESTINATION-OUTSIDE",
+      "observed_at": "2026-02-20",
+      "value": true
+    },
+    {
+      "description": "Region-X is designated adequate in Schedule 1",
+      "epistemic_status": "OBSERVED",
+      "evidence_digest": "sha256:17533d7a10f570e60608651de4c035a9e764f8621538c7c205ca59fa0e70934d",
+      "evidence_id": "EV-SCHEDULE1-CHECK",
+      "fact_id": "F-DESTINATION-ADEQUATE",
+      "observed_at": "2026-02-20",
+      "value": false
+    },
+    {
+      "description": "Each affected data subject gave explicit informed consent to the transfer",
+      "epistemic_status": "OBSERVED",
+      "evidence_digest": "sha256:252d6d380b35f7a44c95aad975ebdfc9c1e66a6acafcb1c50f465440116ce7db",
+      "evidence_id": "EV-CONSENT-SEARCH",
+      "fact_id": "F-CONSENT-GIVEN",
+      "observed_at": "2026-02-20",
+      "value": false
+    },
+    {
+      "description": "Standard Transfer Clauses executed with the recipient and recorded in the transfer register",
+      "epistemic_status": "ALLEGED",
+      "evidence_digest": "sha256:68c1747b89e3b3d647b33597a9981b81a72030ef64d7feefb1f22f65e98eaae6",
+      "evidence_id": "EV-STC-DRAFT",
+      "fact_id": "F-SAFEGUARD-EXECUTED",
+      "observed_at": "2026-02-20",
+      "value": true
+    }
+  ],
+  "foreign_elements": [],
+  "jurisdiction": "ZZ-DEMO",
+  "legally_relevant_time": "2026-02-14",
+  "matter_id": "M-2026-0042",
+  "proposition": {
+    "act": "On 2026-02-14 Acme Analytics Ltd exported 120,000 customer records to a vendor environment hosted in Region-X, outside the Republic.",
+    "actor": "Acme Analytics Ltd",
+    "question": "Was the transfer lawful under the cross-border transfer rules of ZZ-DEMO at the time it occurred?"
+  },
+  "rules": [
+    {
+      "authority_id": "ZZ-DPA-2021-s44",
+      "bound_content_digest": "sha256:38efe470c2c16d1dbdeca8e974bc6f72d8c448b8689a21d2b2df2b87c0326a5a",
+      "description": "A controller shall not transfer personal data to a recipient outside the Republic (s.44)",
+      "elements": [
+        {
+          "description": "actor belongs to the regulated class (controller)",
+          "element_id": "E1",
+          "fact_id": "F-ACTOR-ROLE",
+          "operator": "EQ",
+          "value": "controller"
+        },
+        {
+          "description": "relevant conduct occurred (transfer of personal data)",
+          "element_id": "E2",
+          "fact_id": "F-TRANSFER-OCCURRED",
+          "operator": "IS_TRUE"
+        },
+        {
+          "description": "territorial condition (recipient located outside the Republic)",
+          "element_id": "E3",
+          "fact_id": "F-DESTINATION-OUTSIDE",
+          "operator": "IS_TRUE"
+        }
+      ],
+      "exceptions": [
+        {
+          "authority_id": "ZZ-TR-2022-reg7",
+          "bound_content_digest": "sha256:0688ce56d5cb13a839ac27a75af74c811e11201e919ae68965eca10a9744846e",
+          "description": "s.44(a): destination designated adequate (reg.7, Schedule 1)",
+          "elements": [
+            {
+              "description": "destination is on the Schedule 1 list",
+              "element_id": "XA1",
+              "fact_id": "F-DESTINATION-ADEQUATE",
+              "operator": "IS_TRUE"
+            }
+          ],
+          "exception_id": "X-ADEQUACY"
+        },
+        {
+          "authority_id": "ZZ-TR-2022-reg9",
+          "bound_content_digest": "sha256:ae8c2460fe1486f264b5a5dab7642ef03317046a1bf955d7d514e50126b98867",
+          "description": "s.44(b): approved safeguard mechanism in effect (reg.9 Standard Transfer Clauses)",
+          "elements": [
+            {
+              "description": "Standard Transfer Clauses executed and recorded",
+              "element_id": "XS1",
+              "fact_id": "F-SAFEGUARD-EXECUTED",
+              "operator": "IS_TRUE"
+            }
+          ],
+          "exception_id": "X-SAFEGUARD"
+        },
+        {
+          "authority_id": "ZZ-DPA-2021-s44",
+          "bound_content_digest": "sha256:38efe470c2c16d1dbdeca8e974bc6f72d8c448b8689a21d2b2df2b87c0326a5a",
+          "description": "s.44(c): explicit informed consent of each data subject",
+          "elements": [
+            {
+              "description": "explicit consent given by each data subject",
+              "element_id": "XC1",
+              "fact_id": "F-CONSENT-GIVEN",
+              "operator": "IS_TRUE"
+            }
+          ],
+          "exception_id": "X-CONSENT"
+        }
+      ],
+      "overrides": [],
+      "rule_id": "R-S44-PROHIBITION",
+      "rule_type": "PROHIBITORY",
+      "subject_to": []
+    }
+  ]
+}

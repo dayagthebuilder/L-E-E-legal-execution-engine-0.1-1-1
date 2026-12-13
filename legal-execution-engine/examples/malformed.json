@@ -1,0 +1,17 @@
+{
+  "context_ref": "../fixtures/context.json",
+  "kind": "DETERMINATION",
+  "matter": {
+    "facts": [],
+    "jurisdiction": "ZZ-DEMO",
+    "legally_relevant_time": "not a date",
+    "matter_id": "M-BAD",
+    "proposition": {
+      "act": "x",
+      "question": "y"
+    },
+    "rules": []
+  },
+  "registry_ref": "../fixtures/registry.json",
+  "request_id": "REQ-BAD-001"
+}

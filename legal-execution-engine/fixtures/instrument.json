@@ -1,0 +1,129 @@
+{
+  "clauses": [
+    {
+      "clause_id": "C1",
+      "effect": {
+        "duration_months": 36,
+        "obligor": "P2",
+        "type": "CONFIDENTIALITY_OBLIGATION"
+      },
+      "purpose": "confidentiality obligation",
+      "text": "The Employee shall keep Confidential Information confidential for 36 months after termination.",
+      "uses_terms": [
+        "Confidential Information"
+      ]
+    },
+    {
+      "clause_id": "C2",
+      "effect": {
+        "duration_months": 120,
+        "obligor": "P2",
+        "type": "NON_COMPETE"
+      },
+      "purpose": "post-employment non-compete",
+      "text": "The Employee shall not compete with the Company for 120 months after termination."
+    },
+    {
+      "clause_id": "C3",
+      "effect": {
+        "express": true,
+        "type": "WAIVER",
+        "waived_right": "STATUTORY_NOTICE_PERIOD",
+        "waiving_party": "P2"
+      },
+      "purpose": "waiver of statutory notice",
+      "text": "The Employee waives the statutory notice period."
+    },
+    {
+      "clause_id": "C4",
+      "effect": {
+        "jurisdiction": "ZY-DEMO",
+        "type": "GOVERNING_LAW"
+      },
+      "purpose": "governing law",
+      "text": "This Agreement is governed by the laws of ZY-DEMO."
+    },
+    {
+      "clause_id": "C5",
+      "effect": {
+        "notice_days": 30,
+        "obligor": "P1",
+        "type": "TERMINATION"
+      },
+      "purpose": "termination notice",
+      "text": "The Company may terminate on 30 days' notice."
+    },
+    {
+      "clause_id": "C6",
+      "effect": {
+        "notice_days": 7,
+        "obligor": "P1",
+        "type": "TERMINATION"
+      },
+      "purpose": "termination notice (schedule)",
+      "text": "Notwithstanding clause 5, the Company may terminate on 7 days' notice."
+    },
+    {
+      "clause_id": "C7",
+      "effect": {
+        "obligor": "P2",
+        "type": "RETURN_OF_PROPERTY"
+      },
+      "purpose": "return of Deliverables",
+      "text": "The Employee shall return all Deliverables on termination.",
+      "uses_terms": [
+        "Deliverables"
+      ]
+    }
+  ],
+  "definitions": {
+    "Confidential Information": "All non-public technical and business information disclosed by the Company."
+  },
+  "execution": {
+    "conditions_precedent": [],
+    "effective_date": "2026-03-01",
+    "signatures": [
+      {
+        "evidence_digest": "sha256:35579fa5b98d6c60d113b9a8b19adca2358195f5ed6e02a02a51964c824e47a5",
+        "evidence_id": "EV-NDA-SIG-P1",
+        "party_id": "P1",
+        "signed": true
+      },
+      {
+        "evidence_digest": "sha256:e54e27eb4949d07214666a422d4bd7832eef1c7dda58caeb57b5e1866950486a",
+        "evidence_id": "EV-NDA-SIG-P2",
+        "party_id": "P2",
+        "signed": true
+      }
+    ]
+  },
+  "governing_jurisdiction": "ZZ-DEMO",
+  "instrument_id": "NDA-2026-0117",
+  "instrument_type": "NDA",
+  "parties": [
+    {
+      "capacity": "CORPORATION",
+      "habitual_jurisdiction": "ZZ-DEMO",
+      "name": "Acme Analytics Ltd",
+      "party_id": "P1",
+      "role": "company",
+      "signatory": {
+        "authority_evidence_digest": null,
+        "authority_evidence_id": null,
+        "name": "Chief Operating Officer"
+      }
+    },
+    {
+      "capacity": "NATURAL_PERSON",
+      "habitual_jurisdiction": "ZZ-DEMO",
+      "name": "Employee (data engineer)",
+      "party_id": "P2",
+      "role": "employee"
+    }
+  ],
+  "relevant_jurisdictions": [
+    "ZZ-DEMO"
+  ],
+  "validation_time": "2026-03-01",
+  "version": "1"
+}

@@ -1,0 +1,7 @@
+{
+  "context_ref": "../fixtures/context.json",
+  "kind": "MUTATION_TEST",
+  "matter_ref": "../fixtures/matter.json",
+  "registry_ref": "../fixtures/registry.json",
+  "request_id": "REQ-MUT-001"
+}
